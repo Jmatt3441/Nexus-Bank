@@ -7,7 +7,7 @@ Nexus Bank is an educational simulator, not a financial product. Use fictional a
 - Local account and history files can be modified by anyone with filesystem access.
 - No encryption, hardened authentication, access-control boundary, database transaction isolation or multi-process locking.
 - Whole-dollar integer balances and local timestamps are used.
-- Journal recovery is an educational design, with known implementation defects documented in TESTING.md.
+- Journal recovery is an educational design, with corrected implementation defects and remaining verification needs documented in TESTING.md.
 - Legacy persistence paths do not consistently report write failures.
 
 Never commit real customer information, account files, transaction logs or credentials. The ignore rules protect future untracked files only; they do not remove previously committed data or history.
