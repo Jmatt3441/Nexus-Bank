@@ -101,10 +101,17 @@ bool loadTransferJournal(TransferRecord& transfer)
 		return false;
 	}
 
+	// Retrieve the complete transaction timestamp
+	if (!std::getline(file >> std::ws, loadedTransfer.dateTime))
+	{
+		return false;
+	}
+
 	// Validate the transaction history information
-	if (loadedTransfer.senderTransactionID < 0 || 
-		loadedTransfer.recipientTransactionID < 0 ||
-		loadedTransfer.dateTime.empty())
+	if (loadedTransfer.senderTransactionID <= 0 ||
+		loadedTransfer.recipientTransactionID <= 0 ||
+		loadedTransfer.dateTime.find_first_not_of(" \t\r\n") == std::string::npos ||
+		loadedTransfer.dateTime.find_first_of("\r\n") != std::string::npos)
 	{
 		return false;
 	}
@@ -331,7 +338,7 @@ bool recoverPendingTransfer()
 	if (!saveTransactionSafely(
 		transfer.recipientAccountNumber,
 		transfer.recipientTransactionID,
-		"TransferIN",
+		"TransferIn",
 		transfer.amount,
 		transfer.recipientNewBalance,
 		transfer.dateTime))
@@ -426,8 +433,8 @@ bool saveTransferBalances(const TransferRecord& transfer)
 	// Validate the transaction history information
 	if (transfer.senderTransactionID <= 0 ||
 		transfer.recipientTransactionID <= 0 ||
-		transfer.dateTime.empty() ||
-		transfer.dateTime.find_first_not_of("\r\n") != std::string::npos)
+		transfer.dateTime.find_first_not_of(" \t\r\n") == std::string::npos ||
+		transfer.dateTime.find_first_of("\r\n") != std::string::npos)
 	{
 		return false;
 	}
