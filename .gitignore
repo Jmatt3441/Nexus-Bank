@@ -371,3 +371,12 @@ NexusBankTest/
 vcpkg_installed/
 x64/
 .vs/
+
+# Legacy simulator runtime files and generated outputs
+account.txt
+transaction.txt
+transactions.txt
+GeneratedFiles/
+build/
+*.exe
+*.dll
