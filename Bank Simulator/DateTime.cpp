@@ -14,7 +14,11 @@ string getDateTime()
 
 	tm localTime{};
 
+	#ifdef _WIN32
 	localtime_s(&localTime, &currentTime);
+#else
+	localtime_r(&currentTime, &localTime);
+#endif
 
 	stringstream dateTime;
 
