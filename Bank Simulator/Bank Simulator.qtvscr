@@ -1,0 +1,429 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2026-11-25 17:53:42",
+  "files": {
+    "C:\\Users\\jmatt\\source\\repos\\Bank Simulator\\Bank Simulator\\Bank Simulator.vcxproj": {
+      "before": "7VnfT+NGEL7nSv0bGllUgQfiQNABxfHpSDgaNfwQAfJS6bSxJ8kWe9dar4G01/f+2R3b602cH2en9OCE4AEpu9+sZ8fffDPr/eend++sD4++V7kHEVLOmsZOrW5UgDncpWzUNCI53D4wPtg//mBdCv4HOLLShiGJPHlNxAhk2DSOI+q5RgVXYfhrLGXwi2mGzhh8EtZ86gge8qGsOdw3XbgHjwcgTD8cxGbmbr3eMHD1SsXqSPBPBY+CSpcMwGsa6oEtzoZ0FAki0cEwBSN82WylwxwvcqFptGEQjb70KWvsZhZok1vKTjCWmR+MXYn/rEuPyCEXvp0sYpn6d4rAgTQey8wLnLsCD0gIBe4p1Es4mEbv8f3eU2OHS3yTyH3NtdJxW9M5y9QMTQmLBEAqy0mOtKceHxBvStPbluLJbZph9s5+rW6ZC8OKVb/B5IELNyVdbGmZ2ZBCqOVOI+raf0EdDutOw92uu4OD7b394eH2wRAwZR1yOHzfODx0hzt/a6omNmqZK87lOfEhDIgD9jFhdz3qR8h5LiwzP6ksMA9c/hCmeZ9lg95VPd7VVyHxMokr06CpxPcDLmRFbaxpbGzetpS6XBI53vr9TItIKwhqSn9qAYY/NCrmspeBSenSWC+aRnVjM5eiW182NjPvt6rNZnVGKqpGpj05kywL8vpxPQnA/hgEHnUSaZpL1GRahe4mhOQpXToQRFAIbSkisMzFcWWQOXjNuReCtO939hrTRMpGFbg1JoI4EkQPkTeMonbj2rnRlbHHoE9fR2WdsOVE7PkCN8Tk+t8i1x9zDzAEI0H8i0BSn/6ZvEr1elZOv2jgtTg/X9BfD1tR858vbK+Fq531BDovzKlxrkaePEpgcbuJgiWxzVTVEgts8qAEO1sacsY9VDtwU0kuZ5FpXG8M2LAaa6lcrjgkPmERW4wHCrmIi2abivlyNVNtahHCsro1o7XwSEMZbmKlWnud6pYuWV3uEA/rUZtIktUPXR5LhfYpgZorB2+h0keWFQ1HokRvYVodpoxRry9QWZ7ldC1O/TMSn5Z10sbnDex2KUta2RQ9IxvrdbYZ1Vpei/sB9UANoJ71iWAow934dG4n/7HZzA2mDQ9Ce+1uawzOneqQ9E8NuBSA+u9AGHIx9T20+53zxu7R5/bJ8c3p0efWxXnvonty9PPmCvxWfFJYvpJ+VNyj4wGdMAfOsOVVLs2PaniXsFFERtCThLkEz1ihdJ0g2Nm3zIWp1Aib6LlgWV3K7qaB60WD3iTEt2TjU0PsJS1zOqQffAoM8OtFegTopD7HZxPl8MrpzAn9zPQEOo3qbKF8IlWyZEs+dlSnB565/a9Hlk8Rc+KNJpSKd4EkU5teOqUj1mFSUOwQnAyWHZiWTGgjzcW0W9U/NWAVoVJqnr9R8/uk5sx554U17E29vnP1yrUK89r9KrXrTbW+ISWn9RW5o+k0vWRIOqFj4sUdSA1biaxxW4EWgE3AR8fhEcPrkCJ4m1Bv0qdy7AryQLwyBhKuqV/CkzYEPKTyjDOYFK978khLuNvlxC29txh8LQgL8bMl9ge/4vGXixKudPmIsmKPfVIG1SP35d9GDP4vHj/R5gocoEGJ8PfBwws2OAMWFccnY9UCARauOPI3Hgmv1RXbNAuytz7O0X8BlkuWImwuVQrA84lSCFdpUoSbTZICbJIiBZjZBCkBXUKcQqs4OQpAs6QvAV3fiydZZHQv8GyW7EVQJaAp1TV4kejrfeKU6eV3xnj1RTB3ntcfOdVV1vIvlvpuzv4X",
+      "after": "7VptU9s4EO7nm7n/4PPQgcwccSidthTHnZJQylzCWyh86Qyj2Eqi1rZcWabkrvffb6232HnBSenbtfABsLSSV6tndx+t/O7hgwfui5sotK4xSwmNm/ZWvWFbOPZpQOJh0874YPOZ/cL7/Tf3hNF32OdWGw9QFvJzxIaYp017LyNhYFswSwxPI86T546T+iMcobQeEZ/RlA543aeRE+BrHNIEMydK+/kw51GjsW3D7JblHnIcHTCaJVYH9XHYtNULWzQekGHGEAcFUykM4vN6rcPYD7MAN+027mfDT5ck3n6kR8CY0lSekHGdcmOuSv7jnoSIDyiLPDGJ65hnKQEN0h7zhlcod4ZDjFJcoZ6S+h4KSuvdPHl8V9vBFF/FcreptrTdVlTOdQxCJWABAABlPi6B9iCkfRROYHrRUji5kB7mbT2tN1xnplmh6i88/khZIEGXj3Qd3aQk1HQHGQm8f3AD7zT87WCzEfSfbT5+OtjZfDbA4LI+2hk82d7ZCQZb/xqoijFqmjNK+RGKcJogH3t7KH7fI1EGmKfMdcqdagT4QUA/ptLvtTeYVTXyVd0qMrXCU37Ru7rebgBAplZ4yrupCCoW+FZAcrdv2utrG6a9tt5srq9bx2fWH/s3JOXpRqn37Qde5zI6rddsb22j2xPTKcu1CYMwRtm49tbM6DrmX7m3uXdPNlcFqCihjFtqmqa9tnHRUlHwBPFR7W3XBLtWktRVnKwnMFNqW8480JQXWAoltU9rG9rKYsGFkLZu6xhZGqK9tRznzscJ9l4mSUh8EUKnAoroVnvzJsXiLR3SZ4gRnHqcZdh1ZtvVAK3gOaVhirl3vfV4e+LwulUJt0aIIZ9j1gPJNzGBHANzl1pzSQHXaduXtmMKFyUbzJitFGy/neEGEAS+mOUuRzTEYIIhQ9FxwklE/hZbqbZnYfd3NbxJIt/O6D8PWiE3fTuz/SxYPVwtQJcD8+xgkxJqkFGuAkl7Ux3PC6F7QRKaGgK5aH4SUHT3lENc5MC6IVkUJofUdnuAK+eFuWnmjm+YDqFf4x3FaPE15tdrkI6l3iCzt5XzoKZttvuI8lc0i+FMs4fhBIBVjm/arSzlNBJcYrcVtmiUkBCXNquajyxmLadcQivnLCpwd3GaoiG2JDZR7IOar8lwZFvn+IYXVH5u+TQLAyum3Aop5HlsTUjQn/n/Auy7FvwRh7gIjYWwOIXBYJZzonBcNxB15KqLzKfEc/dvOI7zI6MBrQcEWTigkFs4sAcsAAf2ktKQ9AQV6I0wHDZLtl7NMbRJZ90cyA3LCS/wwmkKV2Bg9QzE5vg+NgR05XnygKA8swN7FgJHayOONKfSWwGMaFZpA9acxGq1FKqX2oa7GFb7kjgZrxu0zmq5sklKG/wrmrYQBu8Ry0sR50sgVkT/X9qw2ool0+Z+2kV5pU4HHVGNgxMsicX5W0p/NivRFjdJUzVAaLtELAbO08krg574DQfIUqPMhSDaa3daI+y/V6ce82gEThhOGPUhaVI20T31Lg+Pth/tXrX3994c7F61jo96x5393YcbC+Rr+Ql0/kzmVTklg+JgnpK7cIxVKk23GvEOiocZZPIeR3GAoL6T8sBPkq2nrjPTZQZ1ocpKYL/kgiTdKB77FvfLKeBsrUmK3oAOid9PbN/L+r1xCmVXDxRP4YjpOpMmo8YBjjEUX2Vl4FAuO6/JqDUv7NZKmHfKAtpkY4o8AZSY6liJAy/ISNPrXw1vr7LYzxcqUJmvAnCqFj23y1jsMOaMADnytZiuo8zpMIMMnOUh1jwagUWYlOg+uke3a5AmCvgTKP/f0T2HFNwN2QZcq2LtPoZaPy3KdAwtcaS74UzHvx88gt7Hzh8b1ROiAAncIHJy2StY4R4KczZWB1qlSewCaYaBzbz0oWISw7V0lXgbkXB8SfgoYOgjCpcZwPE5iZbQpI0TmhLepTEeV88LVcYl1O1QFCy9tlz4nKE4hWsZIDqv4S4N7sWqVenQIYmrxSK0jFQPXS+/G7nw52h8xzFn2MckWcL8lziEDx1wF8dZtX00qmYAMHPVXL55FrhWnzpMvEDvOlQHZSFovljJWapkS65SITztKJXiyk2q5IpOUiErXKRCpuggS4jOAU7lqNw5KoSKoF9CdHUt7jRCw71CsyLYq0RVAJVQN8KzQF/tCofLa36N+NsLpZOKeKnMCKCp+IRAX9sUytu6cGvK4OqSYLaubb6+8P4D"
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2026-11-25 17:53:42</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\jmatt\source\repos\Bank Simulator\Bank Simulator\Bank Simulator.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--t3Sbb3SFDSUCRAGx3gB1l5hQeTKXb1c7+LyFx+GKtxY=-->
