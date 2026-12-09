@@ -1,0 +1,67 @@
+name: Browser demo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Bank Simulator/**'
+      - CMakeLists.txt
+      - '.github/workflows/browser-demo.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: nexus-bank-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Emscripten
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: '3.1.56'
+      - name: Install Qt host tools
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          host: linux
+          target: desktop
+          arch: linux_gcc_64
+          dir: ${{ runner.temp }}/qt
+          set-env: false
+      - name: Install Qt WebAssembly
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          host: linux
+          target: desktop
+          arch: wasm_singlethread
+          dir: ${{ runner.temp }}/qt
+          set-env: false
+      - name: Configure and compile
+        run: |
+          "${RUNNER_TEMP}/qt/Qt/6.8.3/wasm_singlethread/bin/qt-cmake" -S . -B build-wasm -G Ninja -DCMAKE_BUILD_TYPE=Release -DQT_HOST_PATH="${RUNNER_TEMP}/qt/Qt/6.8.3/gcc_64"
+          cmake --build build-wasm --parallel 2
+      - name: Stage static site
+        run: |
+          mkdir -p site
+          cp build-wasm/NexusBank.html site/index.html
+          cp build-wasm/NexusBank.js build-wasm/NexusBank.wasm build-wasm/qtloader.js site/
+          find build-wasm -maxdepth 1 -type f \( -name '*.svg' -o -name '*.png' -o -name '*.data' \) -exec cp {} site/ \;
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
