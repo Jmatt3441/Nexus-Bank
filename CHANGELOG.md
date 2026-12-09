@@ -11,8 +11,12 @@ Initial published educational development snapshot.
 - Transfer interface, receipt design and journal-based recovery implementation.
 - Portfolio documentation and build instructions.
 
-### Known issues
-Transfer timestamp validation, journal parsing and transaction-type casing require correction. See TESTING.md. The published snapshot has not been independently built or regression-tested.
+### Fixed
+- Transfer timestamp validation, journal timestamp extraction, positive transaction IDs and incoming transaction-type casing.
+- Author demonstrated a successful $200 transfer after the fixes.
+
+### Verification
+Full regression and interrupted-transfer recovery testing on the corrected snapshot remain unverified. See TESTING.md.
 
 ### Future improvements
 Automated tests, reliable transactional storage, stronger credential protection and distributable Windows packaging.
