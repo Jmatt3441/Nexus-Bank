@@ -21,7 +21,28 @@ On a clean first launch, the application creates fictional demonstration account
 
 ## Application screenshots
 
-The application includes a dark-themed login, registration, dashboard with color-coded transaction history, transfer amount dialog, confirmation dialog and completed transfer receipt. Screenshot files are prepared for upload.
+### Banking dashboard
+Manage balances, deposits, withdrawals and transfers, with color-coded transaction history.
+
+![Nexus Bank dashboard](dashboard.webp)
+
+### Login and registration
+
+| Secure-entry interface (demo PIN) | Customer registration |
+| --- | --- |
+| ![Login](login.webp) | ![Registration](registration.webp) |
+
+### Account-to-account transfer workflow
+
+| Enter transfer details | Review and confirm |
+| --- | --- |
+| ![Transfer dialog](transfer.webp) | ![Transfer confirmation](transfer-confirmation.webp) |
+
+### Completed transfer receipt
+
+![Successful transfer receipt](transfer-receipt.webp)
+
+The receipt demonstrates a successful $200 transfer using fictional demonstration accounts.
 
 ## Documentation
 - [Build guide](BUILD.md)
