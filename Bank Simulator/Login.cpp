@@ -1,7 +1,9 @@
 #include "Login.h"
 #include <iostream>
 #include <string>
+#ifdef _WIN32
 #include <conio.h>
+#endif
 
 int login(const std::vector<Account>& accounts)
 {
@@ -21,6 +23,7 @@ int login(const std::vector<Account>& accounts)
 
 		std::cout << "Enter PIN: ";
 
+#ifdef _WIN32
 		char ch;
 
 		//Mask PIN input
@@ -45,6 +48,9 @@ int login(const std::vector<Account>& accounts)
 			}
 		}
 
+#else
+		std::getline(std::cin, pin);
+#endif
 		std::cout << "\n";
 
 		//Search all customer accounts
