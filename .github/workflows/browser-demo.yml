@@ -39,14 +39,9 @@ jobs:
           dir: ${{ runner.temp }}/qt
           set-env: false
       - name: Install Qt WebAssembly
-        uses: jurplel/install-qt-action@v4
-        with:
-          version: '6.8.3'
-          host: linux
-          target: wasm
-          arch: wasm_singlethread
-          dir: ${{ runner.temp }}/qt
-          set-env: false
+        run: |
+          python3 -m aqt list-qt all_os wasm --arch 6.8.3
+          python3 -m aqt install-qt all_os wasm 6.8.3 wasm_singlethread --outputdir "${RUNNER_TEMP}/qt/Qt"
       - name: Configure and compile
         run: |
           "${RUNNER_TEMP}/qt/Qt/6.8.3/wasm_singlethread/bin/qt-cmake" -S . -B build-wasm -G Ninja -DCMAKE_BUILD_TYPE=Release -DQT_HOST_PATH="${RUNNER_TEMP}/qt/Qt/6.8.3/gcc_64"
