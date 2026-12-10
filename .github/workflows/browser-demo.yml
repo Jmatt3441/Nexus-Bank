@@ -28,7 +28,7 @@ jobs:
       - name: Install Emscripten
         uses: mymindstorm/setup-emsdk@v14
         with:
-          version: '3.1.70'
+          version: '3.1.56'
       - name: Install Qt host tools
         uses: jurplel/install-qt-action@v4
         with:
